@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru" data-l="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Нумерология miron1126 — число судьбы, число дня, квадрат Пифагора</title>
+<meta name="description" content="Приложение для Android и iOS: число судьбы, гороскопы, карта планет, квадрат Пифагора, 98 тестов и 60 мини-игр. Посчитай своё число прямо на сайте.">
+<meta property="og:title" content="Нумерология miron1126">
+<meta property="og:description" content="Узнай своё число судьбы прямо на сайте. Приложение для Android и iOS.">
+<meta property="og:image" content="https://miron11265282.github.io/Numerology-miron1126/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b0a1f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23140f35'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23f2c46d' stroke-width='2' stroke-dasharray='3 4'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23f2c46d' font-family='Georgia'%3E7%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="num.css">
+<script>(function(){var d=document.documentElement,l=localStorage.getItem('nm_l')||((navigator.language||'ru').slice(0,2)==='ru'?'ru':'en');d.dataset.l=l;d.lang=l})()</script>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<header class="top">
+ <div class="wrap topin">
+  <a class="brand" href="#"><span class="seal">7</span><span><span class="ru">Нумерология</span><span class="en">Numerology</span></span></a>
+  <nav class="nav">
+   <a href="#calc"><span class="ru">Твоё число</span><span class="en">Your number</span></a>
+   <a href="#square"><span class="ru">Квадрат</span><span class="en">Square</span></a>
+   <a href="#app"><span class="ru">Приложение</span><span class="en">App</span></a>
+   <a href="#get"><span class="ru">Скачать</span><span class="en">Download</span></a>
+  </nav>
+  <button class="lang" id="lang"><span class="ru">EN</span><span class="en">RU</span></button>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap heroin">
+  <div>
+   <p class="kick"><span class="ru">miron1126 представляет</span><span class="en">miron1126 presents</span></p>
+   <h1><span class="ru">Твои числа<br><i>уже знают</i></span><span class="en">Your numbers<br><i>already know</i></span></h1>
+   <p class="lead"><span class="ru">Число судьбы, гороскоп, карта планет, квадрат Пифагора и число дня с подсказкой. 98 тестов и 60 мини-игр в одном приложении для Android и iPhone.</span><span class="en">Life path number, horoscope, planet map, Pythagorean square and a daily number with advice. 98 quizzes and 60 mini-games in one app for Android and iPhone.</span></p>
+   <div class="btns">
+    <a class="btn gold" href="#calc"><span class="ru">Узнать своё число</span><span class="en">Find my number</span> ✦</a>
+    <a class="btn" href="app/"><span class="ru">Открыть в браузере</span><span class="en">Open in browser</span></a>
+   </div>
+   <div class="today" id="today"></div>
+  </div>
+  <div class="orbit" aria-hidden="true">
+   <div class="ring r1"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></div>
+   <div class="ring r2"><span>♈</span><span>♉</span><span>♊</span><span>♋</span><span>♌</span><span>♍</span><span>♎</span><span>♏</span><span>♐</span><span>♑</span><span>♒</span><span>♓</span></div>
+   <div class="phone"><img src="img/app.jpg" alt=""></div>
+  </div>
+ </div>
+</section>
+
+<!-- CALCULATOR -->
+<section class="sec" id="calc">
+ <div class="wrap">
+  <p class="kick"><span class="ru">прямо сейчас</span><span class="en">right now</span></p>
+  <h2><span class="ru">Посчитай своё число</span><span class="en">Calculate your number</span></h2>
+  <form class="calc" id="form" autocomplete="off">
+   <label><span class="ru">Дата рождения</span><span class="en">Date of birth</span><input type="date" id="bd" required min="1900-01-01" max="2026-12-31"></label>
+   <label><span class="ru">Имя (необязательно)</span><span class="en">Name (optional)</span><input type="text" id="nm" maxlength="40" placeholder="Мирон"></label>
+   <button class="btn gold" type="submit"><span class="ru">Рассчитать</span><span class="en">Calculate</span></button>
+  </form>
+  <p class="small dim"><span class="ru">Ничего не отправляется в интернет: всё считается у тебя в браузере.</span><span class="en">Nothing is sent anywhere: everything is calculated in your browser.</span></p>
+  <div class="res" id="res" hidden>
+   <div class="card main">
+    <span class="lbl"><span class="ru">Путь жизни</span><span class="en">Life path</span></span>
+    <b class="bignum" id="lp">7</b>
+    <h3 id="lpT"></h3>
+    <p id="lpD"></p>
+   </div>
+   <div class="side">
+    <div class="card mini"><span class="lbl"><span class="ru">Знак зодиака</span><span class="en">Zodiac sign</span></span><b id="zz"></b></div>
+    <div class="card mini"><span class="lbl"><span class="ru">Число имени</span><span class="en">Name number</span></span><b id="nn">—</b><small id="nnT"></small></div>
+    <div class="card mini"><span class="lbl"><span class="ru">Личный день сегодня</span><span class="en">Personal day today</span></span><b id="pd"></b><small id="pdT"></small></div>
+    <div class="card mini"><span class="lbl"><span class="ru">Личный год</span><span class="en">Personal year</span></span><b id="py"></b><small id="pyT"></small></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- PYTHAGOREAN SQUARE -->
+<section class="sec" id="square">
+ <div class="wrap sqwrap">
+  <div>
+   <p class="kick"><span class="ru">психоматрица</span><span class="en">psychomatrix</span></p>
+   <h2><span class="ru">Квадрат Пифагора</span><span class="en">Pythagorean square</span></h2>
+   <p class="lead"><span class="ru">Девять клеток, и в каждой — сколько раз цифра встретилась в твоей дате и рабочих числах. Нажми на клетку, чтобы узнать, что она значит.</span><span class="en">Nine cells, each showing how many times a digit appears in your date and working numbers. Tap a cell to see what it means.</span></p>
+   <p class="work" id="work"></p>
+   <div class="cellinfo" id="cellinfo"><span class="ru">Сначала введи дату выше ↑</span><span class="en">Enter your date above first ↑</span></div>
+  </div>
+  <div class="sq" id="sq"></div>
+ </div>
+</section>
+
+<!-- APP FEATURES -->
+<section class="sec" id="app">
+ <div class="wrap">
+  <p class="kick"><span class="ru">в приложении</span><span class="en">in the app</span></p>
+  <h2><span class="ru">Всё о тебе в одном месте</span><span class="en">Everything about you in one place</span></h2>
+  <div class="feat">
+   <div class="f"><i>🔢</i><h3><span class="ru">Числа</span><span class="en">Numbers</span></h3><p class="ru">Путь жизни, судьба, душа, личность, день рождения, личный год, месяц и день, подробный отчёт на год.</p><p class="en">Life path, destiny, soul, personality, birthday, personal year, month and day, a detailed yearly report.</p></div>
+   <div class="f"><i>📅</i><h3><span class="ru">Каждый день</span><span class="en">Every day</span></h3><p class="ru">Число дня: что делать и чего избегать, аффирмация, цвет дня, задание и серия заходов.</p><p class="en">Number of the day: what to do and avoid, an affirmation, a color, a task and a streak.</p></div>
+   <div class="f"><i>🗓</i><h3><span class="ru">Удачные дни</span><span class="en">Lucky days</span></h3><p class="ru">Для свадьбы, переезда, поездки, учёбы, сделки, выступления и знакомства.</p><p class="en">For a wedding, a move, a trip, studies, a deal, a performance or a date.</p></div>
+   <div class="f"><i>🪐</i><h3><span class="ru">Звёзды</span><span class="en">Stars</span></h3><p class="ru">Гороскопы, карта планет и знаки зодиака с описаниями.</p><p class="en">Horoscopes, a planet map and zodiac signs with descriptions.</p></div>
+   <div class="f"><i>📱</i><h3><span class="ru">Виджет</span><span class="en">Widget</span></h3><p class="ru">Число дня прямо на рабочем столе Android и ежедневное напоминание.</p><p class="en">The number of the day right on your Android home screen, plus a daily reminder.</p></div>
+   <div class="f"><i>🔒</i><h3><span class="ru">Только у тебя</span><span class="en">Private</span></h3><p class="ru">Все данные хранятся только на устройстве. Никаких аккаунтов.</p><p class="en">All data stays on your device. No accounts.</p></div>
+  </div>
+  <div class="counts">
+   <div><b data-n="98">0</b><span class="ru">тестов</span><span class="en">quizzes</span></div>
+   <div><b data-n="60">0</b><span class="ru">мини-игр</span><span class="en">mini-games</span></div>
+   <div><b data-n="12">0</b><span class="ru">знаков зодиака</span><span class="en">zodiac signs</span></div>
+   <div><b>∞</b><span class="ru">вопросов к вселенной</span><span class="en">questions to the universe</span></div>
+  </div>
+  <div class="games">
+   <span>2048</span><span class="ru">Арканоид</span><span class="en">Arkanoid</span><span class="ru">Башня</span><span class="en">Tower</span><span class="ru">Бегун</span><span class="en">Runner</span><span class="ru">Выключи свет</span><span class="en">Lights Out</span><span class="ru">Выше или ниже</span><span class="en">Higher or Lower</span><span class="ru">Двадцать одно</span><span class="en">Twenty-one</span><span class="ru">Дуэль стихий</span><span class="en">Elements Duel</span><span class="ru">Заливка</span><span class="en">Flood Fill</span><span class="ru">Звёздный питомец</span><span class="en">Star Pet</span><span class="ru">Звёздный тап</span><span class="en">Star Tap</span><span class="ru">Колесо знаков</span><span class="en">Zodiac Wheel</span><span class="ru">Космическая арфа</span><span class="en">Cosmic Harp</span><span class="ru">Космический бой</span><span class="en">Space Battle</span><span class="ru">Змейка чисел</span><span class="en">Number Snake</span><span class="ru">и ещё 45…</span><span class="en">and 45 more…</span>
+  </div>
+ </div>
+</section>
+
+<!-- ORACLE -->
+<section class="sec" id="oracle">
+ <div class="wrap oracle">
+  <h2><span class="ru">Спроси у чисел</span><span class="en">Ask the numbers</span></h2>
+  <p class="lead"><span class="ru">Задай вопрос «да или нет», нажми на шар и не принимай ответ слишком всерьёз.</span><span class="en">Ask a yes-or-no question, tap the orb and don't take the answer too seriously.</span></p>
+  <button class="orb" id="orb"><span id="orbT">?</span></button>
+ </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section class="sec" id="get">
+ <div class="wrap">
+  <h2><span class="ru">Скачать</span><span class="en">Download</span></h2>
+  <div class="dl">
+   <a class="dlc" href="https://github.com/miron11265282/Numerology-miron1126/releases/download/Numerology/Numerology_miron1126_v6.5.apk"><i>🤖</i><b>Android</b><span class="ru">APK · открой и разреши установку из неизвестных источников</span><span class="en">APK · open it and allow unknown sources</span></a>
+   <a class="dlc" href="https://github.com/miron11265282/Numerology-miron1126/releases/download/Numerology/Numerology_miron1126_v6.5.ipa"><i>🍏</i><b>iPhone</b><span class="ru">IPA · ставится через AltStore или Sideloadly</span><span class="en">IPA · install with AltStore or Sideloadly</span></a>
+   <a class="dlc" href="app/"><i>🌐</i><b><span class="ru">Браузер</span><span class="en">Browser</span></b><span class="ru">открыть приложение прямо здесь</span><span class="en">open the app right here</span></a>
+  </div>
+  <p class="small dim"><span class="ru">Нумерология — это развлечение, а не научный прогноз. Важные решения принимай головой.</span><span class="en">Numerology is for fun, not a scientific forecast. Make important decisions with your head.</span></p>
+ </div>
+</section>
+</main>
+
+<footer class="foot">
+ <div class="wrap">
+  <div><b><span class="ru">Нумерология</span><span class="en">Numerology</span></b> · miron1126 · <a href="https://t.me/miron1126">Telegram</a> · <a href="https://github.com/miron11265282/Numerology-miron1126">GitHub</a> · <a href="https://www.youtube.com/@Miron11265">YouTube</a></div>
+  <div class="dim"><span class="ru">Другие проекты</span><span class="en">More projects</span>: <a href="https://miron11265282.github.io/PhoneLogy-Miron1126/">PhoneLogy</a> · <a href="https://miron11265282.github.io/FlashLab-Miron1126/">Flash Lab</a> · <a href="https://miron11265282.github.io/TechShop-Miron1126/">TechShop</a> · <a href="https://miron11265282.github.io/TechVerse-Miron1126/">TechVerse</a> · <a href="https://miron11265282.github.io/mess/">miron1126mess</a> · <a href="https://miron11265282.github.io/"><span class="ru">все</span><span class="en">all</span></a></div>
+ </div>
+</footer>
+<script src="num.js"></script>
+</body>
+</html>
