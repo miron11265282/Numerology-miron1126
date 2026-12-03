@@ -1,154 +1,94 @@
 <!DOCTYPE html>
-<html lang="ru" data-l="ru">
+<html lang="ru">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Нумерология miron1126 — число судьбы, число дня, квадрат Пифагора</title>
-<meta name="description" content="Приложение для Android и iOS: число судьбы, гороскопы, карта планет, квадрат Пифагора, 98 тестов и 60 мини-игр. Посчитай своё число прямо на сайте.">
-<meta property="og:title" content="Нумерология miron1126">
-<meta property="og:description" content="Узнай своё число судьбы прямо на сайте. Приложение для Android и iOS.">
+<title>Нумерология miron1126: число судьбы, число дня, квадрат Пифагора</title>
+<meta name="description" content="Приложение для Android и iOS: число судьбы, гороскопы, квадрат Пифагора, 98 тестов и 60 мини-игр. Посчитай своё число прямо на сайте.">
+<meta property="og:title" content="Нумерология miron1126: число судьбы, число дня, квадрат Пифагора">
+<meta property="og:description" content="Приложение для Android и iOS: число судьбы, гороскопы, квадрат Пифагора, 98 тестов и 60 мини-игр. Посчитай своё число прямо на сайте.">
 <meta property="og:image" content="https://miron11265282.github.io/Numerology-miron1126/img/og.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0a1f">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23140f35'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23f2c46d' stroke-width='2' stroke-dasharray='3 4'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23f2c46d' font-family='Georgia'%3E7%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="num.css">
-<script>(function(){var d=document.documentElement,l=localStorage.getItem('nm_l')||((navigator.language||'ru').slice(0,2)==='ru'?'ru':'en');d.dataset.l=l;d.lang=l})()</script>
+<meta name="theme-color" content="#E7E9EC">
+<link rel="icon" href="https://miron11265282.github.io/favicon.ico">
+<link rel="stylesheet" href="f/fonts.css">
+<style>
+:root{--bg:#E7E9EC;--ink:#15171B;--soft:#5F6670;--line:#C9CDD3;--hot:#F2700C}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Golos Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+#gl{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0}
+.name{position:fixed;left:0;right:0;bottom:-0.12em;z-index:0;font:800 clamp(70px,15.6vw,300px)/1 Unbounded,sans-serif;letter-spacing:-.055em;color:#D5D8DD;white-space:nowrap;text-align:center;pointer-events:none;transition:opacity .6s,transform .8s cubic-bezier(.2,.7,.2,1)}
+body.deep .name{opacity:0;transform:translateY(20%)}
+header{position:fixed;top:0;left:0;right:0;z-index:5;background:linear-gradient(var(--bg) 60%,transparent);display:flex;align-items:center;gap:22px;padding:20px clamp(20px,4vw,56px)}
+header b{font:800 18px Unbounded;letter-spacing:-.02em}
+header nav{margin-left:auto;display:flex;gap:20px;font-size:15px}
+header nav a{text-decoration:none;color:var(--soft)}header nav a:hover{color:var(--ink)}
+main{position:relative;z-index:2}
+.ch{min-height:100vh;display:flex;align-items:center;padding:0 clamp(20px,6vw,96px)}
+.tx{max-width:430px}
+.ch h1{font:800 clamp(38px,4.6vw,64px)/1.02 Unbounded;letter-spacing:-.04em;margin:0 0 20px}
+.ch h2{font:800 clamp(34px,4vw,54px)/1.02 Unbounded;letter-spacing:-.04em;margin:0 0 14px}
+.ch p{margin:0 0 14px;color:#2E333A;font-size:18px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:18px 0 24px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:15px;color:var(--soft)}
+.facts b{display:block;color:var(--ink);font:500 22px Unbounded;letter-spacing:-.03em}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.b{display:inline-block;padding:13px 22px;border-radius:999px;font:600 16px "Golos Text";text-decoration:none;border:1.5px solid var(--ink);transition:background .15s,color .15s}
+.b.dark{background:var(--ink);color:#fff}.b:hover{background:var(--ink);color:#fff}.b.dark:hover{background:var(--hot);border-color:var(--hot)}
+.b:focus-visible,header a:focus-visible,.rail button:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.hint{display:flex;align-items:center;gap:10px;color:var(--soft);font-size:15px;margin-top:26px}
+.hint i{width:22px;height:34px;border:1.5px solid var(--soft);border-radius:12px;position:relative}
+.hint i:after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:var(--soft);animation:wheel 1.8s infinite}
+@keyframes wheel{60%{transform:translateY(8px);opacity:0}}
+@media (prefers-reduced-motion:reduce){.hint i:after{animation:none}}
+.rail{position:fixed;right:clamp(16px,3vw,44px);top:50%;transform:translateY(-50%);z-index:4;display:flex;flex-direction:column;gap:4px;opacity:0;transition:opacity .4s;pointer-events:none}
+body.deep .rail{opacity:1;pointer-events:auto}
+body.zoom .rail{opacity:0;pointer-events:none}
+.rail button{all:unset;cursor:pointer;display:flex;align-items:center;justify-content:flex-end;gap:10px;font-size:14px;color:var(--soft);padding:4px 0}
+.rail button:after{content:"";width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;transition:background .2s,transform .2s}
+.rail button.on{color:var(--ink)}.rail button.on:after{background:var(--hot);border-color:var(--hot);transform:scale(1.3)}
+.end{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:0 clamp(20px,6vw,96px)}
+.end h2{font:800 clamp(38px,4.8vw,70px)/1.02 Unbounded;letter-spacing:-.05em;margin:0 0 26px;max-width:600px}
+.end .row{display:flex;flex-wrap:wrap;gap:10px}
+footer{position:relative;z-index:2;padding:26px clamp(20px,6vw,96px) 40px;color:var(--soft);font-size:14px}
+@media (max-width:820px){
+ header nav{display:none}
+ .ch{align-items:flex-end;padding-bottom:6vh}
+ .tx{background:linear-gradient(transparent,rgba(231,233,236,.92) 30px);padding-top:30px;max-width:none}
+ .facts{display:none}
+ .ch h2{font-size:30px;margin-bottom:8px}
+ .rail{display:none}
+ .ch p{font-size:16px}
+}
+.nogl .name{position:static;display:block;color:#cfd3d8}
+.fb{display:none;width:100%;border-radius:14px;margin-bottom:18px}
+.nogl .fb{display:block}.nogl #gl,.nogl .rail{display:none}
+.ver{font-size:14px!important;color:var(--soft)!important;min-height:1.4em;margin:-4px 0 6px!important}
+.keys{position:fixed;left:clamp(20px,6vw,96px);bottom:22px;z-index:4;font-size:13px;color:var(--soft);display:flex;gap:8px;align-items:center}
+.keys kbd{font:500 12px "Golos Text";border:1px solid var(--line);border-bottom-width:2px;border-radius:6px;padding:1px 7px;background:#f4f5f7;color:var(--ink)}
+@media (max-width:820px){.keys{display:none}}
+
+.endp{max-width:560px;color:#2E333A;font-size:18px;margin:-8px 0 24px}
+</style>
 </head>
 <body>
-<canvas id="sky" aria-hidden="true"></canvas>
-
-<header class="top">
- <div class="wrap topin">
-  <a class="brand" href="#"><span class="seal">7</span><span><span class="ru">Нумерология</span><span class="en">Numerology</span></span></a>
-  <nav class="nav">
-   <a href="#calc"><span class="ru">Твоё число</span><span class="en">Your number</span></a>
-   <a href="#square"><span class="ru">Квадрат</span><span class="en">Square</span></a>
-   <a href="#app"><span class="ru">Приложение</span><span class="en">App</span></a>
-   <a href="#get"><span class="ru">Скачать</span><span class="en">Download</span></a>
-  </nav>
-  <button class="lang" id="lang"><span class="ru">EN</span><span class="en">RU</span></button>
- </div>
-</header>
-
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="name" aria-hidden="true">1126</div>
+<header><b><a href="https://miron11265282.github.io/" style="text-decoration:none">Нумерология</a></b><nav><a href="classic.html#calc">Посчитать</a><a href="classic.html#square">Квадрат</a><a href="app/">Веб-версия</a><a href="#s5">Скачать</a><a href="https://miron11265282.github.io/">Все проекты</a></nav></header>
+<div class="rail" id="rail"><button data-k="1" data-go="1">Число дня</button><button data-k="2" data-go="2">Квадрат</button><button data-k="3" data-go="3">Приложение</button><button data-k="4" data-go="4">Оракул</button></div><div class="keys" aria-hidden="true"><kbd>↑</kbd><kbd>↓</kbd> листают разделы</div>
 <main>
-<section class="hero">
- <div class="wrap heroin">
-  <div>
-   <p class="kick"><span class="ru">miron1126 представляет</span><span class="en">miron1126 presents</span></p>
-   <h1><span class="ru">Твои числа<br><i>уже знают</i></span><span class="en">Your numbers<br><i>already know</i></span></h1>
-   <p class="lead"><span class="ru">Число судьбы, гороскоп, карта планет, квадрат Пифагора и число дня с подсказкой. 98 тестов и 60 мини-игр в одном приложении для Android и iPhone.</span><span class="en">Life path number, horoscope, planet map, Pythagorean square and a daily number with advice. 98 quizzes and 60 mini-games in one app for Android and iPhone.</span></p>
-   <div class="btns">
-    <a class="btn gold" href="#calc"><span class="ru">Узнать своё число</span><span class="en">Find my number</span> ✦</a>
-    <a class="btn" href="app/"><span class="ru">Открыть в браузере</span><span class="en">Open in browser</span></a>
-   </div>
-   <div class="today" id="today"></div>
-  </div>
-  <div class="orbit" aria-hidden="true">
-   <div class="ring r1"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span></div>
-   <div class="ring r2"><span>♈</span><span>♉</span><span>♊</span><span>♋</span><span>♌</span><span>♍</span><span>♎</span><span>♏</span><span>♐</span><span>♑</span><span>♒</span><span>♓</span></div>
-   <div class="phone"><img src="img/app.jpg" alt=""></div>
-  </div>
- </div>
-</section>
-
-<!-- CALCULATOR -->
-<section class="sec" id="calc">
- <div class="wrap">
-  <p class="kick"><span class="ru">прямо сейчас</span><span class="en">right now</span></p>
-  <h2><span class="ru">Посчитай своё число</span><span class="en">Calculate your number</span></h2>
-  <form class="calc" id="form" autocomplete="off">
-   <label><span class="ru">Дата рождения</span><span class="en">Date of birth</span><input type="date" id="bd" required min="1900-01-01" max="2026-12-31"></label>
-   <label><span class="ru">Имя (необязательно)</span><span class="en">Name (optional)</span><input type="text" id="nm" maxlength="40" placeholder="Мирон"></label>
-   <button class="btn gold" type="submit"><span class="ru">Рассчитать</span><span class="en">Calculate</span></button>
-  </form>
-  <p class="small dim"><span class="ru">Ничего не отправляется в интернет: всё считается у тебя в браузере.</span><span class="en">Nothing is sent anywhere: everything is calculated in your browser.</span></p>
-  <div class="res" id="res" hidden>
-   <div class="card main">
-    <span class="lbl"><span class="ru">Путь жизни</span><span class="en">Life path</span></span>
-    <b class="bignum" id="lp">7</b>
-    <h3 id="lpT"></h3>
-    <p id="lpD"></p>
-   </div>
-   <div class="side">
-    <div class="card mini"><span class="lbl"><span class="ru">Знак зодиака</span><span class="en">Zodiac sign</span></span><b id="zz"></b></div>
-    <div class="card mini"><span class="lbl"><span class="ru">Число имени</span><span class="en">Name number</span></span><b id="nn">—</b><small id="nnT"></small></div>
-    <div class="card mini"><span class="lbl"><span class="ru">Личный день сегодня</span><span class="en">Personal day today</span></span><b id="pd"></b><small id="pdT"></small></div>
-    <div class="card mini"><span class="lbl"><span class="ru">Личный год</span><span class="en">Personal year</span></span><b id="py"></b><small id="pyT"></small></div>
-   </div>
-  </div>
- </div>
-</section>
-
-<!-- PYTHAGOREAN SQUARE -->
-<section class="sec" id="square">
- <div class="wrap sqwrap">
-  <div>
-   <p class="kick"><span class="ru">психоматрица</span><span class="en">psychomatrix</span></p>
-   <h2><span class="ru">Квадрат Пифагора</span><span class="en">Pythagorean square</span></h2>
-   <p class="lead"><span class="ru">Девять клеток, и в каждой — сколько раз цифра встретилась в твоей дате и рабочих числах. Нажми на клетку, чтобы узнать, что она значит.</span><span class="en">Nine cells, each showing how many times a digit appears in your date and working numbers. Tap a cell to see what it means.</span></p>
-   <p class="work" id="work"></p>
-   <div class="cellinfo" id="cellinfo"><span class="ru">Сначала введи дату выше ↑</span><span class="en">Enter your date above first ↑</span></div>
-  </div>
-  <div class="sq" id="sq"></div>
- </div>
-</section>
-
-<!-- APP FEATURES -->
-<section class="sec" id="app">
- <div class="wrap">
-  <p class="kick"><span class="ru">в приложении</span><span class="en">in the app</span></p>
-  <h2><span class="ru">Всё о тебе в одном месте</span><span class="en">Everything about you in one place</span></h2>
-  <div class="feat">
-   <div class="f"><i>🔢</i><h3><span class="ru">Числа</span><span class="en">Numbers</span></h3><p class="ru">Путь жизни, судьба, душа, личность, день рождения, личный год, месяц и день, подробный отчёт на год.</p><p class="en">Life path, destiny, soul, personality, birthday, personal year, month and day, a detailed yearly report.</p></div>
-   <div class="f"><i>📅</i><h3><span class="ru">Каждый день</span><span class="en">Every day</span></h3><p class="ru">Число дня: что делать и чего избегать, аффирмация, цвет дня, задание и серия заходов.</p><p class="en">Number of the day: what to do and avoid, an affirmation, a color, a task and a streak.</p></div>
-   <div class="f"><i>🗓</i><h3><span class="ru">Удачные дни</span><span class="en">Lucky days</span></h3><p class="ru">Для свадьбы, переезда, поездки, учёбы, сделки, выступления и знакомства.</p><p class="en">For a wedding, a move, a trip, studies, a deal, a performance or a date.</p></div>
-   <div class="f"><i>🪐</i><h3><span class="ru">Звёзды</span><span class="en">Stars</span></h3><p class="ru">Гороскопы, карта планет и знаки зодиака с описаниями.</p><p class="en">Horoscopes, a planet map and zodiac signs with descriptions.</p></div>
-   <div class="f"><i>📱</i><h3><span class="ru">Виджет</span><span class="en">Widget</span></h3><p class="ru">Число дня прямо на рабочем столе Android и ежедневное напоминание.</p><p class="en">The number of the day right on your Android home screen, plus a daily reminder.</p></div>
-   <div class="f"><i>🔒</i><h3><span class="ru">Только у тебя</span><span class="en">Private</span></h3><p class="ru">Все данные хранятся только на устройстве. Никаких аккаунтов.</p><p class="en">All data stays on your device. No accounts.</p></div>
-  </div>
-  <div class="counts">
-   <div><b data-n="98">0</b><span class="ru">тестов</span><span class="en">quizzes</span></div>
-   <div><b data-n="60">0</b><span class="ru">мини-игр</span><span class="en">mini-games</span></div>
-   <div><b data-n="12">0</b><span class="ru">знаков зодиака</span><span class="en">zodiac signs</span></div>
-   <div><b>∞</b><span class="ru">вопросов к вселенной</span><span class="en">questions to the universe</span></div>
-  </div>
-  <div class="games">
-   <span>2048</span><span class="ru">Арканоид</span><span class="en">Arkanoid</span><span class="ru">Башня</span><span class="en">Tower</span><span class="ru">Бегун</span><span class="en">Runner</span><span class="ru">Выключи свет</span><span class="en">Lights Out</span><span class="ru">Выше или ниже</span><span class="en">Higher or Lower</span><span class="ru">Двадцать одно</span><span class="en">Twenty-one</span><span class="ru">Дуэль стихий</span><span class="en">Elements Duel</span><span class="ru">Заливка</span><span class="en">Flood Fill</span><span class="ru">Звёздный питомец</span><span class="en">Star Pet</span><span class="ru">Звёздный тап</span><span class="en">Star Tap</span><span class="ru">Колесо знаков</span><span class="en">Zodiac Wheel</span><span class="ru">Космическая арфа</span><span class="en">Cosmic Harp</span><span class="ru">Космический бой</span><span class="en">Space Battle</span><span class="ru">Змейка чисел</span><span class="en">Number Snake</span><span class="ru">и ещё 45…</span><span class="en">and 45 more…</span>
-  </div>
- </div>
-</section>
-
-<!-- ORACLE -->
-<section class="sec" id="oracle">
- <div class="wrap oracle">
-  <h2><span class="ru">Спроси у чисел</span><span class="en">Ask the numbers</span></h2>
-  <p class="lead"><span class="ru">Задай вопрос «да или нет», нажми на шар и не принимай ответ слишком всерьёз.</span><span class="en">Ask a yes-or-no question, tap the orb and don't take the answer too seriously.</span></p>
-  <button class="orb" id="orb"><span id="orbT">?</span></button>
- </div>
-</section>
-
-<!-- DOWNLOAD -->
-<section class="sec" id="get">
- <div class="wrap">
-  <h2><span class="ru">Скачать</span><span class="en">Download</span></h2>
-  <div class="dl">
-   <a class="dlc" href="https://github.com/miron11265282/Numerology-miron1126/releases/download/Numerology/Numerology_miron1126_v6.5.apk"><i>🤖</i><b>Android</b><span class="ru">APK · открой и разреши установку из неизвестных источников</span><span class="en">APK · open it and allow unknown sources</span></a>
-   <a class="dlc" href="https://github.com/miron11265282/Numerology-miron1126/releases/download/Numerology/Numerology_miron1126_v6.5.ipa"><i>🍏</i><b>iPhone</b><span class="ru">IPA · ставится через AltStore или Sideloadly</span><span class="en">IPA · install with AltStore or Sideloadly</span></a>
-   <a class="dlc" href="app/"><i>🌐</i><b><span class="ru">Браузер</span><span class="en">Browser</span></b><span class="ru">открыть приложение прямо здесь</span><span class="en">open the app right here</span></a>
-  </div>
-  <p class="small dim"><span class="ru">Нумерология — это развлечение, а не научный прогноз. Важные решения принимай головой.</span><span class="en">Numerology is for fun, not a scientific forecast. Make important decisions with your head.</span></p>
- </div>
-</section>
+<section class="ch" id="s0"><div class="tx"><h1>Твои числа уже знают</h1><p>Число судьбы, число дня и квадрат Пифагора. Приложение для Android и iPhone, а посчитать можно прямо тут.</p><div class="btns"><a class="b dark" href="classic.html#calc">Посчитать своё число</a><a class="b" href="app/">Веб-версия</a></div><div class="hint"><i></i>Прокрути вниз или жми стрелки на клавиатуре</div></div></section>
+<section class="ch" id="s1"><div class="tx"><h2>Число сегодняшнего дня</h2><p>Цифры даты складываются, пока не останется одна. Это число дня, и оно меняется каждый день.</p></div></section>
+<section class="ch" id="s2"><div class="tx"><h2>Квадрат Пифагора</h2><p>Девять клеток по цифрам даты рождения: характер, энергия, память. Каждую клетку можно открыть.</p><div class="btns"><a class="b dark" href="classic.html#square">Построить свой квадрат</a></div></div></section>
+<section class="ch" id="s3"><div class="tx"><img class="fb" src="img3d/nu-og.jpg" alt="" loading="lazy"><h2>Всё о тебе в одном месте</h2><p>Гороскопы, карта планет, совместимость, 98 тестов и 60 мини-игр.</p><div class="facts"><span><b>98</b>тестов</span><span><b>60</b>мини-игр</span></div></div></section>
+<section class="ch" id="s4"><div class="tx"><img class="fb" src="img3d/numerology.jpg" alt="" loading="lazy"><h2>Спроси у чисел</h2><p>Задай вопрос, и оракул ответит числом.</p><div class="btns"><a class="b" href="classic.html#oracle">Спросить</a></div></div></section>
+<section class="end" id="s5"><h2>Скачай приложение</h2><p class="endp">Android и iPhone. Или открой веб-версию без установки.</p><div class="row"><a class="b dark" href="https://github.com/miron11265282/Numerology-miron1126/releases/download/Numerology/Numerology_miron1126_v6.5.apk">Android (APK)</a><a class="b" href="https://github.com/miron11265282/Numerology-miron1126/releases/download/Numerology/Numerology_miron1126_v6.5.ipa">iPhone (IPA)</a><a class="b" href="app/">Веб-версия</a></div></section>
 </main>
-
-<footer class="foot">
- <div class="wrap">
-  <div><b><span class="ru">Нумерология</span><span class="en">Numerology</span></b> · miron1126 · <a href="https://t.me/miron1126">Telegram</a> · <a href="https://github.com/miron11265282/Numerology-miron1126">GitHub</a> · <a href="https://www.youtube.com/@Miron11265">YouTube</a></div>
-  <div class="dim"><span class="ru">Другие проекты</span><span class="en">More projects</span>: <a href="https://miron11265282.github.io/PhoneLogy-Miron1126/">PhoneLogy</a> · <a href="https://miron11265282.github.io/FlashLab-Miron1126/">Flash Lab</a> · <a href="https://miron11265282.github.io/TechShop-Miron1126/">TechShop</a> · <a href="https://miron11265282.github.io/TechVerse-Miron1126/">TechVerse</a> · <a href="https://miron11265282.github.io/mess/">miron1126mess</a> · <a href="https://miron11265282.github.io/"><span class="ru">все</span><span class="en">all</span></a></div>
- </div>
-</footer>
-<script src="num.js"></script>
+<footer>Сделано Miron1126. Все проекты: <a href="https://miron11265282.github.io/PhoneLogy-Miron1126/">PhoneLogy</a>, <a href="https://miron11265282.github.io/SignalLost-Miron1126/">Signal Lost</a>, <a href="https://miron11265282.github.io/FlashLab-Miron1126/">Flash Lab 7</a>, <a href="https://miron11265282.github.io/TechShop-Miron1126/">TechShop</a>, <a href="https://miron11265282.github.io/TechVerse-Miron1126/">TechVerse</a>, <a href="https://github.com/miron11265282/MironHub">Miron Hub</a>, <a href="https://miron11265282.github.io/mess/">miron1126mess</a>, <a href="https://miron11265282.github.io/Numerology-miron1126/">Нумерология</a>. <a href="https://t.me/miron1126">Telegram</a>, <a href="https://www.youtube.com/@Miron11265">YouTube</a>, <a href="https://github.com/miron11265282">GitHub</a>.</footer>
+<script>window.STORY=[{"s": "show", "id": "numerology"}, {"s": "num"}, {"s": "num"}, {"s": "show", "id": "nu-og", "pose": "old"}, {"s": "show", "id": "numerology", "pose": "expl"}, {"s": "end", "id": "numerology"}];window.IMGDIR='img3d/';
+document.querySelectorAll('#rail button').forEach(function(b){b.onclick=function(){var s=document.querySelectorAll('.ch,.end')[+b.dataset.go];s&&s.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}});</script>
+<script src="3d-app.js"></script>
+<script type="module" src="3d-engine.js"></script>
 </body>
 </html>
