@@ -3,19 +3,19 @@
 <h3 align="center">🔮 Нумерология и астрология в одном приложении · Numerology &amp; astrology app</h3>
 
 <p align="center">
-<a href="https://github.com/miron11265282/Numerology-miron1126/releases/latest"><img src="https://img.shields.io/github/v/release/miron11265282/Numerology-miron1126?style=flat-square&color=1aa0e0&label=версия" alt="release"></a>
-<a href="https://github.com/miron11265282/Numerology-miron1126/releases"><img src="https://img.shields.io/github/downloads/miron11265282/Numerology-miron1126/total?style=flat-square&color=2f7d6d&label=скачиваний" alt="downloads"></a>
-<a href="https://github.com/miron11265282/Numerology-miron1126/stargazers"><img src="https://img.shields.io/github/stars/miron11265282/Numerology-miron1126?style=flat-square&color=f2c14e&label=⭐" alt="stars"></a>
+<a href="https://github.com/miron11265282/Numerology-miron1126/releases/latest"><img src="https://img.shields.io/github/v/release/miron11265282/Numerology-miron1126?labelColor=15171B&style=flat-square&color=F2700C&label=версия" alt="release"></a>
+<a href="https://github.com/miron11265282/Numerology-miron1126/releases"><img src="https://img.shields.io/github/downloads/miron11265282/Numerology-miron1126/total?labelColor=15171B&style=flat-square&color=F2700C&label=скачиваний" alt="downloads"></a>
+<a href="https://github.com/miron11265282/Numerology-miron1126/stargazers"><img src="https://img.shields.io/github/stars/miron11265282/Numerology-miron1126?labelColor=15171B&style=flat-square&color=F2700C&label=⭐" alt="stars"></a>
 <img src="https://img.shields.io/badge/Java_·_Swift_·_HTML-555?style=flat-square" alt="Java_·_Swift_·_HTML">
-<img src="https://img.shields.io/badge/Android_·_iOS-8a5a3b?style=flat-square" alt="platforms">
-<a href="https://github.com/miron11265282/Numerology-miron1126/commits"><img src="https://img.shields.io/github/last-commit/miron11265282/Numerology-miron1126?style=flat-square&label=обновлено" alt="last commit"></a>
+<img src="https://img.shields.io/badge/Android_·_iOS-15171B?style=flat-square" alt="platforms">
+<a href="https://github.com/miron11265282/Numerology-miron1126/commits"><img src="https://img.shields.io/github/last-commit/miron11265282/Numerology-miron1126?labelColor=15171B&color=F2700C&style=flat-square&label=обновлено" alt="last commit"></a>
 </p>
 
 <p align="center"><a href="https://miron11265282.github.io/Numerology-miron1126/"><b>Сайт проекта</b></a> &nbsp; <a href="https://miron11265282.github.io/Numerology-miron1126/app/">Веб-версия</a> &nbsp; <a href="https://miron11265282.github.io/">Все игры Miron1126</a></p>
 
 <p align="center">
-<a href="https://github.com/miron11265282/Numerology-miron1126/releases/download/Numerology/Numerology_miron1126_v6.5.apk"><img src="https://img.shields.io/badge/🤖_Скачать_для_Android-3DDC84?style=for-the-badge" alt="" height="36"></a>
-<a href="https://github.com/miron11265282/Numerology-miron1126/releases/download/Numerology/Numerology_miron1126_v6.5.ipa"><img src="https://img.shields.io/badge/🍏_Скачать_для_iPhone-111111?style=for-the-badge" alt="" height="36"></a>
+<a href="https://github.com/miron11265282/Numerology-miron1126/releases/download/Numerology/Numerology_miron1126_v6.5.apk"><img src="https://img.shields.io/badge/🤖_Скачать_для_Android-15171B?style=for-the-badge" alt="" height="36"></a>
+<a href="https://github.com/miron11265282/Numerology-miron1126/releases/download/Numerology/Numerology_miron1126_v6.5.ipa"><img src="https://img.shields.io/badge/🍏_Скачать_для_iPhone-15171B?style=for-the-badge" alt="" height="36"></a>
 </p>
 
 <table><tr>
@@ -67,9 +67,9 @@
 
 <p align="center"><b>Автор · Author: Miron1126</b></p>
 <p align="center">
-<a href="https://t.me/miron1126"><img src="https://img.shields.io/badge/Telegram-@miron1126-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-<a href="https://github.com/miron11265282"><img src="https://img.shields.io/badge/GitHub-miron11265282-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://www.youtube.com/@Miron11265"><img src="https://img.shields.io/badge/YouTube-Miron11265-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<a href="https://t.me/miron1126"><img src="https://img.shields.io/badge/Telegram-@miron1126-15171B?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+<a href="https://github.com/miron11265282"><img src="https://img.shields.io/badge/GitHub-miron11265282-15171B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://www.youtube.com/@Miron11265"><img src="https://img.shields.io/badge/YouTube-Miron11265-15171B?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
 <p align="center"><sub>🎮 Другие проекты: <a href="https://github.com/miron11265282/PhoneLogy-Miron1126">📱 PhoneLogy</a> · <a href="https://github.com/miron11265282/FlashLab-Miron1126">⚡ Flash Lab</a> · <a href="https://github.com/miron11265282/TechShop-Miron1126">🖥 TechShop</a> · <a href="https://github.com/miron11265282/miron1126mess">💬 miron1126mess</a> · <a href="https://github.com/miron11265282/TechVerse-Miron1126">🧩 TechVerse</a> · <a href="https://github.com/miron11265282/Numerology-miron1126">🔮 Нумерология</a></sub><br><sub>⭐ Понравилось? Поставь звезду, это очень помогает!</sub></p>
